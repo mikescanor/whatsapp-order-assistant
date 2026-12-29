@@ -1,0 +1,4 @@
+__pycache__/
+.env
+orders.csv
+*.pyc
